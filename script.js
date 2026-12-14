@@ -81,4 +81,3 @@ if (themeToggle) {
     updateThemeButton();
   });
 }
-<script src="script.js"></script>
